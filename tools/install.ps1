@@ -67,7 +67,7 @@ $apk = Join-Path $here 'TV OS.apk'; if (-not (Test-Path $apk)) { $apk = Join-Pat
 if (-not (Test-Path $apk)) {
     Say 'The app itself, TV OS.apk, is not in this folder.'
     if (Ask 'Fetch it from the TV OS releases page now (about 15 MB)?') {
-        try { Invoke-WebRequest 'https://github.com/RishvanthAmsaraj/tvos-launcher/releases/download/v1.1.0/TV%20OS.apk' -OutFile (Join-Path $here 'TV OS.apk') -UseBasicParsing; $apk = Join-Path $here 'TV OS.apk' } catch { End "That didn't work: $($_.Exception.Message). Download TV OS.apk from github.com/RishvanthAmsaraj/tvos-launcher/releases and put it in this folder." 'Red' }
+        try { Invoke-WebRequest 'https://github.com/RishvanthAmsaraj/tvos-launcher/releases/download/v1.1.0/TV.OS.apk' -OutFile (Join-Path $here 'TV OS.apk') -UseBasicParsing; $apk = Join-Path $here 'TV OS.apk' } catch { End "That didn't work: $($_.Exception.Message). Download TV OS.apk from github.com/RishvanthAmsaraj/tvos-launcher/releases and put it in this folder." 'Red' }
     } else { End 'Download TV OS.apk from the releases page and put it in this folder, then run this again.' }
 }
 Say 'Installing...'
