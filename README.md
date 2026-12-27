@@ -12,16 +12,16 @@ TV OS replaces the stock launcher with a small carousel of your apps, a live bac
 
 | The lake | The photo |
 |---|---|
-| ![The lake home screen](docs/screenshots/the-lake/01-home-day.jpg) | ![The photo home screen](docs/screenshots/the-photo/01-home.jpg) |
+| ![The lake home screen](https://raw.githubusercontent.com/RishvanthAmsaraj/TVOS/main/docs/screenshots/the-lake/01-home-day.jpg) | ![The photo home screen](https://raw.githubusercontent.com/RishvanthAmsaraj/TVOS/main/docs/screenshots/the-photo/01-home.jpg) |
 | A mountain lake whose light follows the time of day. The clock is liquid glass, standing behind the mountains; the weather shows in the scenery. | One picture that stays, with the time in the corner. It can be a photo of your own. |
 
 ## Watch it
 
 The browser edition, same pictures, measures and timing as the TV apps:
 
-<video src="https://github.com/RishvanthAmsaraj/TVOS/raw/main/docs/videos/the-lake.mp4" width="100%" autoplay muted loop playsinline controls></video>
+<video src="https://raw.githubusercontent.com/RishvanthAmsaraj/TVOS/main/docs/videos/the-lake.mp4" width="100%" autoplay muted loop playsinline controls></video>
 
-<video src="https://github.com/RishvanthAmsaraj/TVOS/raw/main/docs/videos/the-photo.mp4" width="100%" autoplay muted loop playsinline controls></video>
+<video src="https://raw.githubusercontent.com/RishvanthAmsaraj/TVOS/main/docs/videos/the-photo.mp4" width="100%" autoplay muted loop playsinline controls></video>
 
 Full-quality versions of both videos are attached to the [latest release](https://github.com/RishvanthAmsaraj/TVOS/releases).
 
