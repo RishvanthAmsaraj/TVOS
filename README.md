@@ -15,13 +15,36 @@ TV OS replaces the stock launcher with a small carousel of your apps, a live bac
 | ![The lake home screen](https://raw.githubusercontent.com/RishvanthAmsaraj/TVOS/main/docs/screenshots/the-lake/01-home-day.jpg) | ![The photo home screen](https://raw.githubusercontent.com/RishvanthAmsaraj/TVOS/main/docs/screenshots/the-photo/01-home.jpg) |
 | A mountain lake whose light follows the time of day. The clock is liquid glass, standing behind the mountains; the weather shows in the scenery. | One picture that stays, with the time in the corner. It can be a photo of your own. |
 
+## See it
+
+The lake (the Android app on a test TV):
+
+| | | |
+|---|---|---|
+| ![Home by day](https://raw.githubusercontent.com/RishvanthAmsaraj/TVOS/main/docs/screenshots/the-lake/01-home-day.jpg) | ![Home at dawn](https://raw.githubusercontent.com/RishvanthAmsaraj/TVOS/main/docs/screenshots/the-lake/02-home-dawn.jpg) | ![Home at dusk](https://raw.githubusercontent.com/RishvanthAmsaraj/TVOS/main/docs/screenshots/the-lake/03-home-dusk.jpg) |
+| ![Home at night](https://raw.githubusercontent.com/RishvanthAmsaraj/TVOS/main/docs/screenshots/the-lake/04-home-night.jpg) | ![Weather](https://raw.githubusercontent.com/RishvanthAmsaraj/TVOS/main/docs/screenshots/the-lake/05-weather.jpg) | ![The week](https://raw.githubusercontent.com/RishvanthAmsaraj/TVOS/main/docs/screenshots/the-lake/06-week.jpg) |
+| ![Settings](https://raw.githubusercontent.com/RishvanthAmsaraj/TVOS/main/docs/screenshots/the-lake/07-settings.jpg) | ![Voice control](https://raw.githubusercontent.com/RishvanthAmsaraj/TVOS/main/docs/screenshots/the-lake/08-voice.jpg) | ![App options](https://raw.githubusercontent.com/RishvanthAmsaraj/TVOS/main/docs/screenshots/the-lake/09-app-options.jpg) |
+| ![Moving an app](https://raw.githubusercontent.com/RishvanthAmsaraj/TVOS/main/docs/screenshots/the-lake/10-move-app.jpg) | ![Screensaver](https://raw.githubusercontent.com/RishvanthAmsaraj/TVOS/main/docs/screenshots/the-lake/11-screensaver.jpg) | ![](https://raw.githubusercontent.com/RishvanthAmsaraj/TVOS/main/docs/screenshots/the-lake/01-home-day.jpg) |
+
+The photo:
+
+| | | |
+|---|---|---|
+| ![Home](https://raw.githubusercontent.com/RishvanthAmsaraj/TVOS/main/docs/screenshots/the-photo/01-home.jpg) | ![Weather](https://raw.githubusercontent.com/RishvanthAmsaraj/TVOS/main/docs/screenshots/the-photo/02-weather.jpg) | ![Settings](https://raw.githubusercontent.com/RishvanthAmsaraj/TVOS/main/docs/screenshots/the-photo/03-settings.jpg) |
+| ![Moving an app](https://raw.githubusercontent.com/RishvanthAmsaraj/TVOS/main/docs/screenshots/the-photo/04-move-app.jpg) | ![Screensaver](https://raw.githubusercontent.com/RishvanthAmsaraj/TVOS/main/docs/screenshots/the-photo/05-screensaver.jpg) | ![](https://raw.githubusercontent.com/RishvanthAmsaraj/TVOS/main/docs/screenshots/the-photo/01-home.jpg) |
+
+First start:
+
+
+![First start](https://raw.githubusercontent.com/RishvanthAmsaraj/TVOS/main/docs/screenshots/first-start.jpg)
+
 ## Watch it
 
 The browser edition, same pictures, measures and timing as the TV apps:
 
-<video src="https://raw.githubusercontent.com/RishvanthAmsaraj/TVOS/main/docs/videos/the-lake.mp4" width="100%" autoplay muted loop playsinline controls></video>
+<video src="https://media.githubusercontent.com/media/RishvanthAmsaraj/TVOS/main/docs/videos/the-lake.mp4" width="100%" autoplay muted loop playsinline controls></video>
 
-<video src="https://raw.githubusercontent.com/RishvanthAmsaraj/TVOS/main/docs/videos/the-photo.mp4" width="100%" autoplay muted loop playsinline controls></video>
+<video src="https://media.githubusercontent.com/media/RishvanthAmsaraj/TVOS/main/docs/videos/the-photo.mp4" width="100%" autoplay muted loop playsinline controls></video>
 
 Full-quality versions of both videos are attached to the [latest release](https://github.com/RishvanthAmsaraj/TVOS/releases).
 
