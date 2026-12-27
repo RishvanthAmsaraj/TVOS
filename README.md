@@ -3,10 +3,10 @@
 **A calm, ad-free home screen for your TV.** Android TV, Google TV, Fire TV, LG webOS, Samsung Tizen — and any computer or TV with a web browser. One app, two looks, no recommendations, no ads, no tracking.
 
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
-[![Latest release](https://img.shields.io/github/v/release/RishvanthAmsaraj/tvos-launcher)](https://github.com/RishvanthAmsaraj/tvos-launcher/releases)
-[![Try the browser edition](https://img.shields.io/badge/Try%20it%20live-browser%20edition-2ea44f)](https://rishvanthamsaraj.github.io/tvos-launcher/)
+[![Latest release](https://img.shields.io/github/v/release/RishvanthAmsaraj/TVOS)](https://github.com/RishvanthAmsaraj/TVOS/releases)
+[![Try the browser edition](https://img.shields.io/badge/Try%20it%20live-browser%20edition-2ea44f)](https://rishvanthamsaraj.github.io/TVOS/)
 
-**▶ Try it right now** — the full browser edition in your browser: [rishvanthamsaraj.github.io/tvos-launcher](https://rishvanthamsaraj.github.io/tvos-launcher/)
+**▶ Try it right now** — the full browser edition in your browser: [rishvanthamsaraj.github.io/TVOS](https://rishvanthamsaraj.github.io/TVOS/)
 
 TV OS replaces the stock launcher with a small carousel of your apps, a live background that is rendered once and then played on the TV's video plane, and a home screen that stays quiet until you need it. You pick one of two looks the first time it starts, and can switch any time in its settings:
 
@@ -19,11 +19,11 @@ TV OS replaces the stock launcher with a small carousel of your apps, a live bac
 
 The browser edition, same pictures, measures and timing as the TV apps:
 
-<video src="https://github.com/RishvanthAmsaraj/tvos-launcher/raw/main/docs/videos/the-lake.mp4" width="100%" autoplay muted loop playsinline controls></video>
+<video src="https://github.com/RishvanthAmsaraj/TVOS/raw/main/docs/videos/the-lake.mp4" width="100%" autoplay muted loop playsinline controls></video>
 
-<video src="https://github.com/RishvanthAmsaraj/tvos-launcher/raw/main/docs/videos/the-photo.mp4" width="100%" autoplay muted loop playsinline controls></video>
+<video src="https://github.com/RishvanthAmsaraj/TVOS/raw/main/docs/videos/the-photo.mp4" width="100%" autoplay muted loop playsinline controls></video>
 
-Full-quality versions of both videos are attached to the [latest release](https://github.com/RishvanthAmsaraj/tvos-launcher/releases).
+Full-quality versions of both videos are attached to the [latest release](https://github.com/RishvanthAmsaraj/TVOS/releases).
 
 ## Get it — pick your device
 
@@ -37,13 +37,13 @@ Full-quality versions of both videos are attached to the [latest release](https:
 | **Any other TV with a web browser** (Hisense VIDAA, Panasonic, …) | TV OS in the TV's browser, sent from a computer | [Computers](#computers) |
 | **Roku, Apple TV, VIZIO, newest Fire TV sticks (Vega OS)** | These let nobody add a home screen. Any Google TV stick plugged into the TV works | [Android TV, Google TV, Fire TV](#android-tv-google-tv-fire-tv), on the stick |
 
-Everything to install is on the [releases page](https://github.com/RishvanthAmsaraj/tvos-launcher/releases). You never need to build anything.
+Everything to install is on the [releases page](https://github.com/RishvanthAmsaraj/TVOS/releases). You never need to build anything.
 
 ## Install
 
 ### Android TV, Google TV, Fire TV
 
-Works on Android 5 and newer. Download **`TV OS.apk`** from the [latest release](https://github.com/RishvanthAmsaraj/tvos-launcher/releases/latest), then either:
+Works on Android 5 and newer. Download **`TV OS.apk`** from the [latest release](https://github.com/RishvanthAmsaraj/TVOS/releases/latest), then either:
 
 **With a computer (recommended — everything is set up in one go)**
 
@@ -70,7 +70,7 @@ LG lets no app replace its home screen, so TV OS is an app you open from LG's ap
 1. On the TV: install **Developer Mode** from the LG Content Store (free, from LG), sign in with a free LG developer account ([webostv.developer.lge.com](https://webostv.developer.lge.com)), switch **Dev Mode Status** on — the TV restarts.
 2. Open Developer Mode again, switch **Key Server** on, keep it open (it shows the TV's address and a passphrase).
 3. On a computer in the same network, install [webOS Dev Manager](https://github.com/webosbrew/dev-manager-desktop/releases). Add Device with the TV's address and passphrase.
-4. In that tool choose **Install** and pick **`TV OS for LG.ipk`** from the [latest release](https://github.com/RishvanthAmsaraj/tvos-launcher/releases/latest).
+4. In that tool choose **Install** and pick **`TV OS for LG.ipk`** from the [latest release](https://github.com/RishvanthAmsaraj/TVOS/releases/latest).
 5. TV OS is now in the app row at the bottom of the TV.
 
 Good to know: LG ends Developer Mode after 1000 hours and removes the app — open the Developer Mode app now and then and press "Extend". Remove TV OS by holding OK on it in the app row, then delete.
@@ -81,7 +81,7 @@ Samsung lets no app replace its home screen, so TV OS is an app you open from Sa
 
 1. On the TV: open Apps and type **1 2 3 4 5** on the remote (or press the 123 button first). Switch **Developer mode** on and type your computer's address as "Host PC IP". Hold the power button until the TV restarts.
 2. On the computer, one of these:
-   - **[Apps2Samsung](https://github.com/Apps2Samsung/Apps2Samsung)** (free, made by volunteers): pick your TV, choose your own `.wgt` file — **`TV OS for Samsung.wgt`** from the [latest release](https://github.com/RishvanthAmsaraj/tvos-launcher/releases/latest). It opens Samsung's own sign-in page, makes the certificate and installs.
+   - **[Apps2Samsung](https://github.com/Apps2Samsung/Apps2Samsung)** (free, made by volunteers): pick your TV, choose your own `.wgt` file — **`TV OS for Samsung.wgt`** from the [latest release](https://github.com/RishvanthAmsaraj/TVOS/releases/latest). It opens Samsung's own sign-in page, makes the certificate and installs.
    - Samsung's own way: Tizen Studio with the TV extension → make a certificate in its Certificate Manager → connect the TV in its Device Manager → `tizen install -n "TV OS for Samsung.wgt"`.
 3. TV OS is now in the TV's Apps.
 

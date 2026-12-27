@@ -55,7 +55,7 @@ apk='TV OS.apk'; [ -f "$apk" ] || apk='../TV OS.apk'
 if [ ! -f "$apk" ]; then
   say 'The app itself, TV OS.apk, is not in this folder.'
   if ask 'Fetch it from the TV OS releases page now (about 15 MB)?'; then
-    curl -fL -o 'TV OS.apk' 'https://github.com/RishvanthAmsaraj/tvos-launcher/releases/download/v1.1.0/TV.OS.apk' || end "That didn't work. Download TV OS.apk from github.com/RishvanthAmsaraj/tvos-launcher/releases and put it in this folder, then run this again." 1
+    curl -fL -o 'TV OS.apk' 'https://github.com/RishvanthAmsaraj/TVOS/releases/download/v1.1.0/TV.OS.apk' || end "That didn't work. Download TV OS.apk from github.com/RishvanthAmsaraj/TVOS/releases and put it in this folder, then run this again." 1
     apk='TV OS.apk'
   else
     end 'Download TV OS.apk from the releases page and put it in this folder, then run this again.' 1

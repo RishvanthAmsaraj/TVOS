@@ -7,7 +7,7 @@ TV with a web browser (served from a computer on the same network).
 ## Try it
 
 - **Right now, in this browser:**
-  [https://rishvanthamsaraj.github.io/tvos-launcher/](https://rishvanthamsaraj.github.io/tvos-launcher/)
+  [https://rishvanthamsaraj.github.io/TVOS/](https://rishvanthamsaraj.github.io/TVOS/)
 - **On this computer:** open `index.html` in a browser (or use one of the
   launchers in `tools/`).
 - **On another TV in your home:** run `python3 ../tools/serve.py` (or
