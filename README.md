@@ -40,11 +40,11 @@ First start:
 
 ## Watch it
 
-The browser edition, same pictures, measures and timing as the TV apps:
+The browser edition, same pictures, measures and timing as the TV apps. Click a preview for the full video:
 
-<video src="https://media.githubusercontent.com/media/RishvanthAmsaraj/TVOS/main/docs/videos/the-lake.mp4" width="100%" autoplay muted loop playsinline controls></video>
+[![The lake, live](https://raw.githubusercontent.com/RishvanthAmsaraj/TVOS/main/docs/videos/the-lake-preview.gif)](https://raw.githubusercontent.com/RishvanthAmsaraj/TVOS/main/docs/videos/the-lake.mp4)
 
-<video src="https://media.githubusercontent.com/media/RishvanthAmsaraj/TVOS/main/docs/videos/the-photo.mp4" width="100%" autoplay muted loop playsinline controls></video>
+[![The photo, live](https://raw.githubusercontent.com/RishvanthAmsaraj/TVOS/main/docs/videos/the-photo-preview.gif)](https://raw.githubusercontent.com/RishvanthAmsaraj/TVOS/main/docs/videos/the-photo.mp4)
 
 Full-quality versions of both videos are attached to the [latest release](https://github.com/RishvanthAmsaraj/TVOS/releases).
 
