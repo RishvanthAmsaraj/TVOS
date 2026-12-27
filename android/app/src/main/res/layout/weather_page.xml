@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The weather pill's page: the same glass, size and place (mirrored) as the TV OS settings panel opposite. -->
+<dev.tvos.launcher.GlassFrame xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="@dimen/panel_w"
+    android:layout_height="@dimen/panel_h"
+    android:padding="10dp"
+    app:forText="true">
+
+    <TextView
+        android:id="@+id/wxPlace"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top|start"
+        android:ellipsize="end"
+        android:fontFamily="sans-serif-medium"
+        android:maxLines="1"
+        android:paddingStart="14dp"
+        android:paddingTop="6dp"
+        android:paddingEnd="110dp"
+        android:textColor="#FFFFFFFF"
+        android:textSize="17sp" />
+
+    <TextView
+        android:id="@+id/wxUpdated"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top|end"
+        android:fontFamily="sans-serif"
+        android:paddingTop="10dp"
+        android:paddingEnd="14dp"
+        android:textColor="#99FFFFFF"
+        android:textSize="11.5sp" />
+
+    <dev.tvos.launcher.WeatherPage
+        android:id="@+id/wxPage"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="34dp" />
+</dev.tvos.launcher.GlassFrame>

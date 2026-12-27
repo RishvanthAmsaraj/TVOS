@@ -1,0 +1,9 @@
+# Tells Android to compile all of TV OS when it is installed (the build turns this into app-release.dm, installed beside the APK).
+# Without it a home app that isn't from Google Play runs interpreted until some night's maintenance: on the onn Full HD the voice
+# panel took 2 s to come up the first time.
+HSPLdev/tvos/launcher/**->**(**)**
+Ldev/tvos/launcher/**;
+HSPLandroidx/**->**(**)**
+Landroidx/**;
+HSPLkotlin/**->**(**)**
+Lkotlin/**;

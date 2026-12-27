@@ -1,3 +1,7 @@
+# OS
+.DS_Store
+
+# Android / Gradle (android/ has its own .gitignore too)
 .gradle/
 build/
 local.properties
@@ -6,3 +10,7 @@ local.properties
 *.iml
 *.jks
 keystore.properties
+
+# Installer downloads (adb and the APK fetched at install time)
+platform-tools/
+*.zip

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The system screensaver (AmbientDream): exactly Home's own screensaver. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FF000000"
+    android:clipChildren="false">
+
+    <dev.tvos.launcher.FrostVeil
+        android:id="@+id/dreamVeil"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <include
+        android:id="@+id/dreamAmbient"
+        layout="@layout/ambient_panel" />
+</FrameLayout>

@@ -14,10 +14,20 @@ Changes in this fork
 
 - Renamed the application to TV OS and changed the application id to
   `dev.tvos.launcher`, so it installs alongside Lucerra.
+- Two looks in one app, chosen at first start: "the lake", with a
+  time-of-day live background and a glass clock behind the mountains, and
+  "the photo", a still picture with the time in the corner (your own photo
+  works too).
 - Added the TV OS settings panel, profiles, greeting/goodbye moments, the
-  screensaver, weather, remote-button handling, and the carousel dock refinements.
+  screensaver, weather from Open-Meteo with a weather page, voice controls,
+  remote-button handling, and the carousel dock refinements.
+- Added a browser edition in plain JavaScript that runs on Windows, macOS,
+  Linux and any TV with a web browser, plus packagers that build LG webOS
+  (.ipk) and Samsung Tizen (.wgt) packages from it.
+- Added Windows, macOS and Linux installers for Android TV, Google TV and
+  Fire TV.
 - Removed the upstream branding, marketing site and donation links.
 - Added configuration and setup tools.
 
-The Lucerra name and logo remain the property of the upstream author and are not
-used by this fork.
+The Lucerra name and logo remain the property of the upstream author and are
+not used by this fork.

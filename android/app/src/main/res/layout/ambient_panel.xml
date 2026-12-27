@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The screensaver, over the background behind frosted glass: the time, whole and in the middle, the date and the weather.
+     Each line is Home's own, larger by a round factor (the date 1.75 times, the weather 1.8), so Home's can glide into
+     it: the clock comes down from the sky, the date up from over the dock, the weather in from its pill. Shared by Home's
+     own screensaver, where the clock is Home's and only its place is kept here, and the system one (AmbientDream). -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:clipChildren="false">
+
+    <LinearLayout
+        android:id="@+id/ambCenter"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:clipChildren="false"
+        android:gravity="center_horizontal"
+        android:orientation="vertical">
+
+        <dev.tvos.launcher.SceneClock
+            android:id="@+id/ambTime"
+            android:layout_width="480dp"
+            android:layout_height="220dp"
+            app:digits="180dp" />
+
+        <TextClock
+            android:id="@+id/ambDate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="sans-serif-light"
+            android:format12Hour="EEEE, MMMM d"
+            android:format24Hour="EEEE, MMMM d"
+            android:shadowColor="#73000000"
+            android:shadowRadius="17.5"
+            android:singleLine="true"
+            android:textColor="#FFFFFFFF"
+            android:textSize="42sp" />
+
+        <LinearLayout
+            android:id="@+id/ambWeather"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="13dp"
+            android:clipChildren="false"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:id="@+id/ambWxMini"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:id="@+id/ambWxIcon"
+                    android:layout_width="36dp"
+                    android:layout_height="36dp"
+                    android:importantForAccessibility="no" />
+
+                <TextView
+                    android:id="@+id/ambWxTemp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="9dp"
+                    android:fontFamily="sans-serif-medium"
+                    android:includeFontPadding="false"
+                    android:singleLine="true"
+                    android:textColor="#FFFFFFFF"
+                    android:textSize="27sp" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/ambWxWords"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="13dp"
+                android:fontFamily="sans-serif"
+                android:includeFontPadding="false"
+                android:singleLine="true"
+                android:textColor="#E6FFFFFF"
+                android:textSize="27sp" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A microphone: TV OS's voice controls. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="30dp"
+    android:height="30dp"
+    android:viewportWidth="30"
+    android:viewportHeight="30">
+    <path android:fillColor="#F4F5F7" android:pathData="M10.6,8.4 A4.4,4.4 0 0,1 19.4,8.4 V14.2 A4.4,4.4 0 0,1 10.6,14.2 Z" />
+    <path android:strokeColor="#F4F5F7" android:strokeWidth="2.1" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M6.9,14.2 A8.1,8.1 0 0,0 23.1,14.2 M15,22.4 V26 M11.2,26 H18.8" />
+</vector>

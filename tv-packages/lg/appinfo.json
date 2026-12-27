@@ -1,0 +1,14 @@
+{
+  "id": "dev.tvos.home",
+  "version": "1.1.0",
+  "vendor": "TV OS",
+  "type": "web",
+  "main": "index.html",
+  "title": "TV OS",
+  "icon": "icon.png",
+  "largeIcon": "largeIcon.png",
+  "bgColor": "#000000",
+  "noSplashOnLaunch": true,
+  "resolution": "1920x1080",
+  "disableBackHistoryAPI": true
+}

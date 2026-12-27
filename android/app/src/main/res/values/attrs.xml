@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Glass that carries text over whatever is behind it (menus): softer and a little darker. -->
+    <declare-styleable name="GlassFrame">
+        <attr name="forText" format="boolean" />
+    </declare-styleable>
+    <!-- The time in glass digits. Home's stands behind the scenery; the system screensaver's stands free. -->
+    <declare-styleable name="SceneClock">
+        <attr name="behind" format="boolean" />
+        <!-- How tall the digits are, and where their middle is from the top of the view (its own middle unless given). -->
+        <attr name="digits" format="dimension" />
+        <attr name="middle" format="dimension" />
+    </declare-styleable>
+</resources>

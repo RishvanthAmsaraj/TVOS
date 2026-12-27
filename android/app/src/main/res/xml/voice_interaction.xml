@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- TV OS as the TV's assistant (Voice.kt): what the remote's voice button brings up. -->
+<voice-interaction-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:recognitionService="dev.tvos.launcher.VoiceRecognition"
+    android:sessionService="dev.tvos.launcher.VoiceSessionService"
+    android:supportsAssist="true"
+    android:supportsLaunchVoiceAssistFromKeyguard="false" />

@@ -3,7 +3,7 @@
 # taps around A3-B4 with a warm body and a soft sub-bass thump under them (weight on a soundbar), a glint of glass
 # on top, an airy rising swell for panels, and long chords over a deep pad for power on and off. Everything is
 # low-passed (3.4-4.2 kHz for the taps) and gently attacked.
-param([string]$Out = (Join-Path $PSScriptRoot '..\app\src\main\res\raw'))
+param([string]$Out = (Join-Path $PSScriptRoot '..\android\app\src\main\res\raw'))
 New-Item -ItemType Directory -Force $Out | Out-Null
 
 Add-Type -TypeDefinition @'
